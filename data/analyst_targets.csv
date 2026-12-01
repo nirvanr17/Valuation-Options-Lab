@@ -1,16 +1,19 @@
-analyst,target,publication_date,horizon_months,source_name
-Analyst A,82,2026-09-01,12,Synthetic demonstration
-Analyst B,88,2026-09-02,12,Synthetic demonstration
-Analyst C,91,2026-09-03,12,Synthetic demonstration
-Analyst D,94,2026-09-04,12,Synthetic demonstration
-Analyst E,96,2026-09-05,12,Synthetic demonstration
-Analyst F,98,2026-09-06,12,Synthetic demonstration
-Analyst G,100,2026-09-07,12,Synthetic demonstration
-Analyst H,101,2026-09-08,12,Synthetic demonstration
-Analyst I,103,2026-09-09,12,Synthetic demonstration
-Analyst J,105,2026-09-10,12,Synthetic demonstration
-Analyst K,108,2026-09-11,12,Synthetic demonstration
-Analyst L,110,2026-09-12,12,Synthetic demonstration
-Analyst M,114,2026-09-13,12,Synthetic demonstration
-Analyst N,118,2026-09-14,12,Synthetic demonstration
-Analyst O,126,2026-09-15,12,Synthetic demonstration
+analyst,target,publication_date,horizon_months,source_name,brokerage,action,rating
+Robert Drbul,1275,2026-11-30,12,MarketBeat COST price-target history (retrieved 2026-12-01),BTIG Research,Boost target (1125 to 1275),Buy
+David Belinger,1150,2026-11-17,12,MarketBeat COST price-target history (retrieved 2026-12-01),Mizuho,Boost target (1100 to 1150),Outperform
+Michael Montani,1220,2026-11-17,12,MarketBeat COST price-target history (retrieved 2026-12-01),Stifel Nicolaus,Initiated coverage,Buy
+Zhihan Ma,1155,2026-11-11,12,MarketBeat COST price-target history (retrieved 2026-12-01),Sanford C. Bernstein,Boost target (1143 to 1155),Outperform
+Georgy Vashchenko,1050,2026-11-10,12,MarketBeat COST price-target history (retrieved 2026-12-01),Freedom Broker,Downgrade to Hold (target 1010 to 1050),Hold
+Christopher Horvers,1150,2026-11-05,12,MarketBeat COST price-target history (retrieved 2026-12-01),JPMorgan Chase & Co.,Boost target (1015 to 1150),Overweight
+CICC Research (analyst not listed),1050,2026-10-21,12,MarketBeat COST price-target history (retrieved 2026-12-01),CICC Research,Initiated coverage,Outperform
+Ivan Feinseth,1250,2026-10-15,12,MarketBeat COST price-target history (retrieved 2026-12-01),Tigress Financial,Boost target (1065 to 1250),Buy
+Steven Shemesh,1000,2026-10-09,12,MarketBeat COST price-target history (retrieved 2026-12-01),Royal Bank of Canada,Reiterated,Sector Perform
+Krisztina Katai,1079,2026-09-28,12,MarketBeat COST price-target history (retrieved 2026-12-01),Deutsche Bank,Lower target (1091 to 1079),Buy
+Christopher Graja,1230,2026-09-28,12,MarketBeat COST price-target history (retrieved 2026-12-01),Argus,Reiterated,Buy
+Bill Kirk,781,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),Roth Capital,Reiterated,Sell
+Robert W. Baird (analyst not listed),1175,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),Robert W. Baird,Set target,Not stated
+Bobby Griffin,1050,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),Raymond James Financial,Lower target (1100 to 1050),Outperform
+Jefferies (analyst not listed),1100,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),Jefferies Financial Group,Lower target (1130 to 1100),Not stated
+Michael Baker,1040,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),DA Davidson,Boost target (1000 to 1040),Neutral
+Scot Ciccarelli,955,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),Truist Financial,Lower target (1011 to 955),Hold
+Edward Kelly,950,2026-09-25,12,MarketBeat COST price-target history (retrieved 2026-12-01),Wells Fargo & Company,Lower target (1000 to 950),Equal Weight

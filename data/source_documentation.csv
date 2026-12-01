@@ -1,9 +1,16 @@
 input_name,value,observation_date,source,method_or_note
-Spot price,96,2026-10-16,Synthetic,Closing price
-Risk-free rate,0.045,2026-10-16,Synthetic,Matched maturity
-Dividend yield,0.012,2026-10-16,Synthetic,Continuous yield
-Volatility,0.28,2026-10-16,Synthetic,Implied volatility
-Option bid,8.10,2026-10-16,Synthetic,Selected contract
-Option ask,8.60,2026-10-16,Synthetic,Selected contract
-DCF value,106,2026-10-16,Student model,Per diluted share
-Comparable value,101,2026-10-16,Student model,Per diluted share
+Valuation date,2026-12-01,2026-12-01,Snapshot taken during the trading session,Stock and option quotes captured together on Dec 1 2026 at about 1:05 PM ET. Yahoo stock price is Nasdaq real time; Yahoo option quotes are delayed 15 minutes so the option bid and ask are from about 12:50 PM ET.
+Spot price (COST),1073.06,2026-12-01,Yahoo Finance COST options page (Nasdaq real-time price) https://finance.yahoo.com/quote/COST/options/,"Intraday price at 1:05:43 PM ET. Day range 1071.78 to 1082.00; previous close 1079.73 (Nov 30 2026). Intraday price used so the stock and option quotes share a date."
+Selected option,COST280121P01000000,2026-12-01,Yahoo Finance COST options chain for the Jan 21 2028 expiration https://finance.yahoo.com/quote/COST/options/?date=1832025600,"Listed put, strike 1000, expiration Jan 21 2028, American exercise (standard for U.S. single-stock options), contract multiplier 100. Full chain snapshot saved in data/option_chain_snapshot_2026-12-01.csv."
+Option bid,55.20,2026-12-01,Yahoo Finance COST options chain (15-minute delayed),Bid for COST280121P01000000.
+Option ask,57.60,2026-12-01,Yahoo Finance COST options chain (15-minute delayed),Ask for COST280121P01000000. Spread 2.40 = 4.3% of the 56.40 midpoint.
+Option volume and open interest,volume 20; open interest 54,2026-12-01,Yahoo Finance COST options chain,"Last trade Nov 30 2026 2:00 PM at 54.65. Open interest is low (54 contracts), so the midpoint is treated as a mechanical reference rather than an executable price."
+Volatility (vendor implied),0.2029,2026-12-01,Yahoo Finance COST options chain (implied volatility column),"Vendor IV for the selected put, annualized decimal. Yahoo does not disclose the rate and dividend it uses; the same-strike call shows 0.3264, which is inconsistent with put-call parity. The notebook re-solves IV under this model's rate and dividend as a diagnostic."
+Expiration and maturity,2028-01-21; 1.139726 years,2026-12-01,Option contract terms,"416 calendar days from Dec 1 2026 to Jan 21 2028, divided by 365."
+Risk-free rate,0.045686,2026-11-27,FRED DGS1 (1-year CMT 4.61%) and DGS2 (2-year CMT 4.69%) https://fred.stlouisfed.org/series/DGS1,"Latest FRED observation available on Dec 1 2026 (Nov 27 2026). Linear interpolation to T = 1.1397 years gives 4.6212% bond-equivalent; converted to continuous compounding with r = 2 ln(1 + y/2) = 0.045686 to match the model's exp(-rT) discounting."
+Dividend yield,0.005480,2026-12-01,Yahoo Finance COST quote page (Forward Dividend & Yield 5.88 (0.54%)) https://finance.yahoo.com/quote/COST/,"Forward annual dividend 5.88 (quarterly 1.47) divided by spot 1073.06, used as a continuous yield. Excludes any special dividend; Costco has paid special dividends before, which would raise put value."
+Next earnings date,2026-12-10,2026-12-01,Yahoo Finance COST quote page,"Q1 FY2027 earnings fall inside the option's life, so implied volatility includes an earnings event."
+DCF value,434.33,2026-10-16,Ramnarine Case 3 Integrated Workbook tab 6_DCF_Valuation cell B51,"Equity value per diluted share (444.427mm FY2026 diluted shares); FCFF DCF, WACC 8.69%, g 3.0%, RONIC 25%. Valuation date Oct 16 2026 (price 989.11); not rolled forward to Dec 1 2026."
+Comparable value,535.00,2026-09-15,Ramnarine Case 1 Investment Review Memo (comps base case),"Equity value per share from core peer median EV/EBIT (14.8x; WMT, BJ, PSMT, TGT, KR) with a 35% premium, on LTM data through Q3 FY2026. Valuation date Sep 15 2026; not updated for FY2026 results."
+Analyst targets,18 targets (781 to 1275),2026-09-25 to 2026-11-30,MarketBeat COST forecast page https://www.marketbeat.com/stocks/NASDAQ/COST/forecast/,"Most recent explicit price target from each brokerage published after Costco's FY2026 earnings release (Sep 24 2026). Ratings changes without a target are excluded. Pre-Sep 24 targets excluded as stale. Horizon recorded as 12 months: MarketBeat does not list the horizon, and 12 months is the standard sell-side convention."
+Contract multiplier,100,2026-12-01,Standard listed U.S. equity option terms,100 shares per contract. Per-contract value = per-share value x 100.

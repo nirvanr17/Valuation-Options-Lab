@@ -1,2 +1,2 @@
 company,ticker,valuation_date,spot,strike,maturity_years,risk_free_rate,dividend_yield,volatility,volatility_type,option_type,exercise_style,lattice_steps,market_bid,market_ask,dcf_value,comps_value
-Asteron Systems,ASTR,2026-10-16,96,105,1.0,0.045,0.012,0.28,implied,call,european,200,8.10,8.60,106,101
+Costco Wholesale Corporation,COST,2026-12-01,1073.06,1000,1.1397260273972603,0.045686,0.005480,0.2029,implied,put,european,200,55.20,57.60,434.33,535.00
