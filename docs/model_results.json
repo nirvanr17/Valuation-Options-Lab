@@ -11,12 +11,21 @@
     "volatility": 0.2029,
     "volatility_type": "implied",
     "option_type": "put",
-    "exercise_style": "european",
+    "exercise_style": "american",
     "lattice_steps": 200,
     "market_bid": 55.2,
     "market_ask": 57.6,
     "dcf_value": 434.33,
     "comps_value": 535.0,
+    "contract_multiplier": 100,
+    "expiration_date": "2028-01-21",
+    "option_symbol": "COST280121P01000000",
+    "quote_time": "2026-12-01 13:05 ET (stock real time; option quotes delayed 15 min)",
+    "option_volume": 20,
+    "open_interest": 54,
+    "vendor_implied_volatility": 0.2029,
+    "dcf_valuation_date": "2026-10-16",
+    "comps_valuation_date": "2026-09-15",
     "market_mid": 56.400000000000006
   },
   "analyst_targets": [
@@ -108,7 +117,7 @@
     "message": "Analyst targets are narrower than the volatility input used by CRR."
   },
   "lattice": {
-    "price": 40.60129187517495,
+    "price": 43.18559801844596,
     "u": 1.0154346761876267,
     "d": 0.9847999319408954,
     "p_star": 0.503650799494746,
@@ -146,7 +155,7 @@
   ],
   "comparison": {
     "Analyst-scenario discounted expected payoff": 7.152695715452691,
-    "CRR risk-neutral lattice value": 40.60129187517495,
+    "CRR risk-neutral lattice value": 43.18559801844596,
     "Observed market midpoint": 56.400000000000006
   }
 }

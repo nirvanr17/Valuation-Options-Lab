@@ -1,0 +1,152 @@
+{
+  "model": {
+    "company": "Costco Wholesale Corporation",
+    "ticker": "COST",
+    "valuation_date": "2026-12-01",
+    "spot": 1073.06,
+    "strike": 1000.0,
+    "maturity_years": 1.1397260273972605,
+    "risk_free_rate": 0.045686,
+    "dividend_yield": 0.00548,
+    "volatility": 0.2029,
+    "volatility_type": "implied",
+    "option_type": "put",
+    "exercise_style": "european",
+    "lattice_steps": 200,
+    "market_bid": 55.2,
+    "market_ask": 57.6,
+    "dcf_value": 434.33,
+    "comps_value": 535.0,
+    "market_mid": 56.400000000000006
+  },
+  "analyst_targets": [
+    1275.0,
+    1150.0,
+    1220.0,
+    1155.0,
+    1050.0,
+    1150.0,
+    1050.0,
+    1250.0,
+    1000.0,
+    1079.0,
+    1230.0,
+    781.0,
+    1175.0,
+    1050.0,
+    1100.0,
+    1040.0,
+    955.0,
+    950.0
+  ],
+  "analyst_stats": {
+    "count": 18,
+    "mean": 1092.2222222222222,
+    "median": 1089.5,
+    "std": 124.5729436942613,
+    "min": 781.0,
+    "max": 1275.0
+  },
+  "valuation": {
+    "Current market": 1073.06,
+    "Comparable companies": 535.0,
+    "Student DCF": 434.33,
+    "Analyst median": 1089.5
+  },
+  "states": [
+    {
+      "state": "Severe bear",
+      "quantile": 0.05,
+      "terminal_price": 924.65,
+      "subjective_weight": 0.1,
+      "option_payoff": 75.35000000000002,
+      "weighted_payoff": 7.535000000000003
+    },
+    {
+      "state": "Bear",
+      "quantile": 0.25,
+      "terminal_price": 1042.5,
+      "subjective_weight": 0.2,
+      "option_payoff": 0.0,
+      "weighted_payoff": 0.0
+    },
+    {
+      "state": "Base",
+      "quantile": 0.5,
+      "terminal_price": 1089.5,
+      "subjective_weight": 0.4,
+      "option_payoff": 0.0,
+      "weighted_payoff": 0.0
+    },
+    {
+      "state": "Bull",
+      "quantile": 0.75,
+      "terminal_price": 1170.0,
+      "subjective_weight": 0.2,
+      "option_payoff": 0.0,
+      "weighted_payoff": 0.0
+    },
+    {
+      "state": "Tail",
+      "quantile": 0.95,
+      "terminal_price": 1253.75,
+      "subjective_weight": 0.1,
+      "option_payoff": 0.0,
+      "weighted_payoff": 0.0
+    }
+  ],
+  "valuation_weighted_expected_payoff": 7.152695715452691,
+  "belief_decomposition": {
+    "weight_zero_payoff": 0.9,
+    "weight_positive_payoff": 0.1,
+    "weighted_terminal_payoff": 7.535000000000003,
+    "discount_factor": 0.9492628686732169
+  },
+  "distribution_comparison": {
+    "analyst_log_dispersion": 0.12041973150905784,
+    "crr_horizon_volatility": 0.2166118842158981,
+    "message": "Analyst targets are narrower than the volatility input used by CRR."
+  },
+  "lattice": {
+    "price": 40.60129187517495,
+    "u": 1.0154346761876267,
+    "d": 0.9847999319408954,
+    "p_star": 0.503650799494746,
+    "dt": 0.005698630136986302
+  },
+  "validation": {
+    "valid_risk_neutral_probability": true,
+    "inside_theoretical_bounds": true,
+    "put_call_parity_pass": true,
+    "convergence_pass": true,
+    "parity_residual": -2.6147972675971687e-12,
+    "convergence_gap": -0.02857297567248196
+  },
+  "convergence": [
+    {
+      "steps": 25,
+      "price": 41.02229689490541
+    },
+    {
+      "steps": 50,
+      "price": 40.52421594331096
+    },
+    {
+      "steps": 100,
+      "price": 40.70114126704738
+    },
+    {
+      "steps": 200,
+      "price": 40.60129187517495
+    },
+    {
+      "steps": 500,
+      "price": 40.57271889950247
+    }
+  ],
+  "comparison": {
+    "Analyst-scenario discounted expected payoff": 7.152695715452691,
+    "CRR risk-neutral lattice value": 40.60129187517495,
+    "Observed market midpoint": 56.400000000000006
+  }
+}
