@@ -27,4 +27,7 @@ Vega: $3.69 per share per 1-percentage-point increase in volatility ($368.79 per
 I would revise my conclusion that the model estimates a value below the observed market midpoint if a reliable volatility estimate, observed at the same time as the stock price, reached approximately 23.75%, holding the remaining inputs and observed midpoint constant.
 
 **AI-Use Disclosure:**
-**[Nirvan]** Tool, use, verification and revisions. Start from the draft at the end of the notebook and add your own verification steps.
+Tool: Claude (Anthropic).
+Use: collected the Dec 1, 2026 market data, drafted the input files, wrote the v2 and v3 notebook code, extended the dashboard, drafted the repo documentation, and lightly edited my memo draft (it did not write the memo).
+Verification: I checked the option quote and three analyst targets against Yahoo Finance and MarketBeat.
+Revisions: I kept Claude's light memo edits and the selected contract, inputs and comps value as built.
