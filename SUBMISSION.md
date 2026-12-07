@@ -1,4 +1,4 @@
-# Canvas Submission Template (draft)
+# Canvas Submission Template
 
 The claim, Greek and reversal condition below are taken from the conclusion of the memo in the notebook.
 
