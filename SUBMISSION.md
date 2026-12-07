@@ -1,6 +1,6 @@
 # Canvas Submission Template (draft)
 
-Fields marked **[Nirvan]** are judgments the memo has to support. Write them yourself. The numbers in brackets are only there for reference.
+The claim, Greek and reversal condition below are taken from the conclusion of the memo in the notebook.
 
 **GitHub Repository:**
 https://github.com/nirvanr17/Valuation-Options-Lab
@@ -18,17 +18,13 @@ Put, strike $1,000, expiration January 21, 2028, American exercise, multiplier 1
 I changed the exercise treatment from the template's European default to American, to match the listed contract, and added the required early-exercise comparison. The CRR value rose from $40.60 to $43.19, a $2.58 early-exercise premium, because the 4.57% risk-free rate far exceeds the 0.55% dividend yield.
 
 **Primary Analytical Claim:**
-**[Nirvan]** One sentence.
+The $13.21 gap between the American CRR value ($43.19) and the market midpoint ($56.40) is highly sensitive to the volatility assumption and should not automatically be interpreted as evidence of mispricing.
 
 **Most Important Greek:**
-**[Nirvan]** Greek, value, units, and a one-sentence interpretation. Reference values:
-* delta −0.2577 per $1 per share (−25.8 share-equivalents per contract)
-* vega $3.69 per vol point per share ($368.79 per contract)
-
-The one-day shock ranking puts vega and delta close together; which ranks first depends on the shock sizes assumed.
+Vega: $3.69 per share per 1-percentage-point increase in volatility ($368.79 per contract). Under the selected one-day shock assumptions it is the most economically significant sensitivity, closely followed by delta, which is why the volatility input drives most of the gap between model and market.
 
 **Measurable Reversal Condition:**
-**[Nirvan]** An observable change that would make you revise the conclusion.
+I would revise my conclusion that the model estimates a value below the observed market midpoint if a reliable volatility estimate, observed at the same time as the stock price, reached approximately 23.75%, holding the remaining inputs and observed midpoint constant.
 
 **AI-Use Disclosure:**
 **[Nirvan]** Tool, use, verification and revisions. Start from the draft at the end of the notebook and add your own verification steps.
